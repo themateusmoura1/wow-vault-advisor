@@ -1,0 +1,31 @@
+death_knight="Frosttest"
+level=80
+race=human
+region=us
+server=stormrage
+role=attack
+spec=frost
+head=id=229240,ilevel=619,name=Full_Mythic_Helm
+neck=id=228841,ilevel=610,name=Emberbrand_Choker
+shoulders=id=229238,ilevel=616,name=Glacial_Pauldrons
+back=id=228844,ilevel=606,name=Consecrated_Cloak
+chest=id=229236,ilevel=619,name=Frozen_Cuirass
+wrist=id=228858,ilevel=603,name=Forged_Armbands
+hands=id=229239,ilevel=616,name=Winter_Grips
+waist=id=228886,ilevel=610,name=Runed_Sash
+legs=id=229237,ilevel=619,name=Frostbound_Legplates
+feet=id=228879,ilevel=606,name=Storm-Touched_Boots
+finger1=id=228840,ilevel=610,name=Seal_of_Burning_Truth
+finger2=id=228843,ilevel=606,name=Band_of_Shattered_Ice
+trinket1=id=230111,ilevel=619,name=Icon_of_the_Frozen_Emperor
+trinket2=id=230112,ilevel=606,name=Blood-Spattered_Signet
+main_hand=id=228900,ilevel=619,name=Runeblade_of_Testing
+off_hand=id=228901,ilevel=606,name=Bulwark_of_Testing
+bag1=id=230201,ilevel=610,name=Recovered_Pauldrons
+bag2=id=230202,ilevel=613,name=Vaultbound_Signet
+bag3=id=230203,ilevel=606,name=Spare_Raid_Trinket
+
+# Weekly Reward Choices:
+# choice1: id=230301,ilevel=623,name=Mythic_Vault_Signet,slot=finger
+# choice2: id=230302,ilevel=620,name=Champion_Raid_Trinket,slot=trinket
+# choice3: id=230303,ilevel=616,name=Heroic_Chestguard,slot=chest

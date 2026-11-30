@@ -1,0 +1,15 @@
+[Unit]
+Description=WoW Vault Advisor Discord Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/wow-vault-advisor
+ExecStart=%h/wow-vault-advisor/scripts/run-discord-bot.sh
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=default.target

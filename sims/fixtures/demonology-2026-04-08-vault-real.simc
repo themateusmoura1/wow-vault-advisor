@@ -1,0 +1,209 @@
+# Testlock - Demonology - 2026-04-08 09:20 - EU/Silvermoon
+# SimC Addon 12.0.1-04
+# WoW 12.0.1.66838, TOC 120001
+# Requires SimulationCraft 1000-01 or newer
+
+warlock="Testlock"
+level=90
+race=nightborne
+region=eu
+server=silvermoon
+role=spell
+professions=mining=2/engineering=1
+spec=demonology
+# loot_spec=demonology
+
+talents=CoQAy0jxIDofkwJmoH7WhvESoxMMzMNbmZ2mZGzyAAAAAAAAGzYYBGYb0CNsYwYZMzMzMDAMjZGzMzAMmxM2AAAzMzMjZGsNzAMA
+
+# Saved Loadout: 4TH
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmxMzMmNGmZGzyAAAAAAAAGzYYBGYbYDDLGMzysNzMjZAgZYmZmZGgxMmZAAAmZmZGDjZZGDYA
+# Saved Loadout: 5TH
+# talents=CoQAy0jxIDofkwJmoH7WhvESoxMzMzwsxwMzYWGAAAAAAAwYGDLwAbDLYYxgZWmtZmZMDAMDzMzMzAMmxMDAAwMzMzMDjZZGDYA
+# Saved Loadout: DEMO RAID S
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmZMzwsxwMzYWGAAAAAAgxyyMmZGWMMMz2sYDzYzYMz2sMzMDDAMDzMzMzgZmZmxMDAAwYmZmZYGLzYAD
+# Saved Loadout: PALAS
+# talents=CoQAy0jxIDofkwJmoH7WhvESoxMzMzwsxwMzYWGAAAAAAAwYGDLwAbDLYYxgZWmtZmZMDAMDzMzMzAMmxMDAAwMzMzMDjZZGDYA
+# Saved Loadout: 2ND
+# talents=CoQAy0jxIDofkwJmoH7WhvESotZmZmZY2YYmZMLDAAAAAAwYbZgBMgZYDYsZMGLzyMzMmBAMzMzMDwMDzYmBAAYMzMzMGsMDgB
+# Saved Loadout: DEMO M+
+# talents=CoQAy0jxIDofkwJmoH7WhvESoxMMzMmNzMbzMjZZAAAAAAAAjZMsADsNsghFDGLjZmZmZAgZMzYmZGgxMmxGAAYmZmZMzgtZGgB
+# Saved Loadout: cimhaera
+# talents=CoQAy0jxIDofkwJmoH7WhvESohxMzMmNzYbmZmZbAAAAAAAAjZMsADsNsghFDGLz2MzMmBAmhZmZmZAGzwMAAAzMzMjZMmlZMgB
+# Saved Loadout: 3rd
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmZMzMmNzYbmZmZbAAAAAAAAjZMsADsNsghFDmZZ2mZmxMAwMMzMzMDwYGmBAAYmZmhhxsMjBMA
+# Saved Loadout: DEMO DELVES
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmhZGmNzYbmZMLDAAAAAAwYZZgBMgZYBYsZMzYZ2mZGmBAmZmZmZAmZmZGmZDAAMmZmxYw2MAGA
+
+# Abyssal Immolator's Smoldering Flames (276)
+head=,id=250042,enchant_id=8017,bonus_id=13338/6652/12667/13575/12798
+# Novice Combatant's Necklace (263)
+neck=,id=266314,gem_id=240906,bonus_id=13447/12794
+# Sprawling Fibershells (259)
+shoulder=,id=249634,enchant_id=7971,bonus_id=6652/13577/12789
+# Defiant Defender's Drape (266)
+back=,id=260312,bonus_id=12795/13440/6652/13577/12699
+# Abyssal Immolator's Dreadrobe (276)
+chest=,id=250045,enchant_id=7987,bonus_id=6652/13336/13575/12798
+# Silvermoon City Tabard (1)
+tabard=,id=45585
+# Martyr's Bindings (285)
+wrist=,id=239648,bonus_id=12214/12497/12066/8960/12384/8790/13622/13667/12667,crafted_stats=36/32,crafting_quality=5
+# Sprawling Tendrils (250)
+hands=,id=249631,bonus_id=12786/6652/13577
+# Infernal Greatlock Girdle (266)
+waist=,id=260371,bonus_id=6652/12667/13577/13334/12795/10844,crafted_stats=40/49
+# Leyline Leggings (263)
+legs=,id=251205,bonus_id=13440/40/13577/12699/12790
+# Lightbinder Treads (266)
+feet=,id=258584,bonus_id=12795/13440/6652/13577/12699
+# Occlusion of Void (272)
+finger1=,id=251217,enchant_id=8025,gem_id=240983,bonus_id=13440/6652/13668/12699/12797
+# Bond of Light (266)
+finger2=,id=249369,enchant_id=8025,gem_id=240906,bonus_id=6652/13668/13334/12795
+# Forgotten Farstrider's Insignia (263)
+trinket1=,id=250462,bonus_id=6652/13333/12790,crafted_stats=40
+# Void-Reaper's Libram (263)
+trinket2=,id=251785,bonus_id=6652/12790
+# Aln'hara Cane (285)
+main_hand=,id=245770,enchant_id=7981,bonus_id=12214/12497/12066/12693/8960/8791/13622/13667,crafted_stats=32/36,crafting_quality=5
+
+### Gear from Bags
+#
+# Rockscale Hood (220)
+# head=,id=264567,bonus_id=12769/6652/12667/13578/11311
+#
+# Ribbon of Coiled Malice (250)
+# neck=,id=249337,gem_id=240905,bonus_id=6652/13668/13333/12786
+#
+# Shroud of Cooperation (12)
+# back=,id=63353
+#
+# Obsidian Cape (72)
+# back=,id=200971,enchant_id=6604
+#
+# Wrap of Unity (12)
+# back=,id=63207
+#
+# Potion-Stained Cloak (266)
+# back=,id=193712,bonus_id=12795/13440/6652/13577/12699
+#
+# Preyseeker's Refined Vestments (233)
+# chest=,id=259917,bonus_id=12777/6652/13577
+#
+# Valdrakken Accord Tabard (1)
+# tabard=,id=198732
+#
+# Shal'dorei Tabard (1)
+# tabard=,id=157759
+#
+# Nightbreaker's Bands (201)
+# wrist=,id=264295,bonus_id=13573,drop_level=90
+#
+# Viral Coagulation Sash (201)
+# waist=,id=264300,bonus_id=13573,drop_level=90
+#
+# Infernal Greatlock Girdle (240)
+# waist=,id=260371,bonus_id=6652/12667/13577/13332/12779/10844,crafted_stats=49/40
+#
+# Leggings of the Devouring Advance (246)
+# legs=,id=249323,bonus_id=6652/13577/13333/12785
+#
+# Vileblood Resistant Sabatons (220)
+# legs=,id=264558,bonus_id=12769/6652/13578/11311
+#
+# Fungal Stalker's Stockings (220)
+# legs=,id=264550,bonus_id=12769/43/13578/11311
+#
+# Galactic Warmonger's Slippers (250)
+# feet=,id=255883,bonus_id=13449/13577/12782
+#
+# Purloined Wedding Ring (250)
+# finger1=,id=49812,enchant_id=8025,gem_id=240897,bonus_id=12786/13440/6652/13668/12699
+#
+# Bifurcation Band (263)
+# finger1=,id=251115,enchant_id=8025,gem_id=240906,bonus_id=12794/13440/41/13668/12699
+#
+# Circlet of Encroaching Shadow (250)
+# finger1=,id=256986,gem_id=240905,bonus_id=6652/13668/12782
+#
+# Fetid Dartfrog Idol (201)
+# trinket1=,id=256326,bonus_id=13573/6652,drop_level=90
+#
+# Jelly Replicator (253)
+# trinket1=,id=250242,bonus_id=12787/6652/12699/11215
+#
+# Novice Combatant's Insignia of Alacrity (201)
+# trinket1=,id=267469,bonus_id=13644/13451
+#
+# Ever-Collapsing Void Fissure (250)
+# trinket1=,id=251786,bonus_id=6652/12782
+#
+# Reliquary-Keeper's Lost Shortbow (1)
+# main_hand=,id=263287
+#
+# Ceremonial Hexblade (259)
+# main_hand=,id=251178,bonus_id=12793/13440/6652/12701
+#
+# Crawler's Mindscythe (220)
+# main_hand=,id=264644,bonus_id=12769/40/11311
+#
+# Crawler's Mindscythe (220)
+# main_hand=,id=264644,bonus_id=12769/6652/11311
+#
+# Sporelord's Authority (1)
+# main_hand=,id=263289
+#
+# Grimfang Shank (220)
+# main_hand=,id=264622,bonus_id=12769/6652/11311
+#
+# Verminscale Gavel (220)
+# main_hand=,id=264648,bonus_id=12769/6652/11311
+#
+# Elderbloom Lantern (250)
+# off_hand=,id=249672,bonus_id=12786/41
+#
+# Molten Scream (259)
+# off_hand=,id=171711,bonus_id=8902/12793/7756/12699
+#
+# Grimoire of the Eternal Light (250)
+# off_hand=,id=249276,bonus_id=6652/13333/12786
+
+### Weekly Reward Choices
+#
+# Astalor's Anguish Agitator (246)
+# trinket1=,id=264878,bonus_id=6652/12785
+#
+# Preyseeker's Ritual Blade (246)
+# main_hand=,id=259957,bonus_id=12785/6652
+#
+# War Chaplain's Grips (266)
+# hands=,id=249330,bonus_id=6652/13577/13334/12795
+#
+# Gaze of the Alnseer (266)
+# trinket1=,id=249343,bonus_id=6652/13334/12795
+#
+# Imperator's Banner (266)
+# back=,id=249335,bonus_id=6652/13577/13334/12795
+#
+# Handwraps of the Ascended (272)
+# hands=,id=151300,bonus_id=12801/13440/6652/13577/12699
+#
+# Purloined Wedding Ring (272)
+# finger1=,id=49812,bonus_id=12801/13440/41/13668/12699
+#
+# Abyssal Immolator's Smoldering Flames (272)
+# head=,id=250042,bonus_id=13338/12801/13440/6652/12667/13575
+#
+### End of Weekly Reward Choices
+
+### Additional Character Info
+#
+# catalyst_currencies=3269:8/3378:2/2813:8/3116:8
+#
+# upgrade_currencies=c:3347:12/c:3383:75/c:1813:992/c:3341:70/c:3343:6/c:1792:2763/c:2122:35/i:256559:1
+#
+# slot_high_watermarks=0:276:276/1:263:263/2:259:259/3:276:276/4:266:266/5:263:263/6:266:266/7:285:285/8:250:250/9:266:266/10:263:263/11:266:266/12:285:285/13:259:259/14:0:65/15:0:60/16:259:259
+#
+# upgrade_achievements=42767/61809
+
+# Checksum: a3341619

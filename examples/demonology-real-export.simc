@@ -1,0 +1,68 @@
+# Testlock - Demonology - 2026-04-08 09:20 - EU/Silvermoon
+# SimC Addon 12.0.1-04
+# WoW 12.0.1.66838, TOC 120001
+# Requires SimulationCraft 1000-01 or newer
+
+warlock="Testlock"
+level=90
+race=nightborne
+region=eu
+server=silvermoon
+role=spell
+professions=mining=2/engineering=1
+spec=demonology
+# loot_spec=demonology
+
+talents=CoQAy0jxIDofkwJmoH7WhvESoxMMzMNbmZ2mZGzyAAAAAAAAGzYYBGYb0CNsYwYZMzMzMDAMjZGzMzAMmxM2AAAzMzMjZGsNzAMA
+
+# Saved Loadout: 4TH
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmxMzMmNGmZGzyAAAAAAAAGzYYBGYbYDDLGMzysNzMjZAgZYmZmZGgxMmZAAAmZmZGDjZZGDYA
+# Saved Loadout: 5TH
+# talents=CoQAy0jxIDofkwJmoH7WhvESoxMzMzwsxwMzYWGAAAAAAAwYGDLwAbDLYYxgZWmtZmZMDAMDzMzMzAMmxMDAAwMzMzMDjZZGDYA
+# Saved Loadout: DEMO RAID S
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmZMzwsxwMzYWGAAAAAAgxyyMmZGWMMMz2sYDzYzYMz2sMzMDDAMDzMzMzgZmZmxMDAAwYmZmZYGLzYAD
+# Saved Loadout: PALAS
+# talents=CoQAy0jxIDofkwJmoH7WhvESoxMzMzwsxwMzYWGAAAAAAAwYGDLwAbDLYYxgZWmtZmZMDAMDzMzMzAMmxMDAAwMzMzMDjZZGDYA
+# Saved Loadout: 2ND
+# talents=CoQAy0jxIDofkwJmoH7WhvESotZmZmZY2YYmZMLDAAAAAAwYbZgBMgZYDYsZMGLzyMzMmBAMzMzMDwMDzYmBAAYMzMzMGsMDgB
+# Saved Loadout: DEMO M+
+# talents=CoQAy0jxIDofkwJmoH7WhvESoxMMzMmNzMbzMjZZAAAAAAAAjZMsADsNsghFDGLjZmZmZAgZMzYmZGgxMmxGAAYmZmZMzgtZGgB
+# Saved Loadout: cimhaera
+# talents=CoQAy0jxIDofkwJmoH7WhvESohxMzMmNzYbmZmZbAAAAAAAAjZMsADsNsghFDGLz2MzMmBAmhZmZmZAGzwMAAAzMzMjZMmlZMgB
+# Saved Loadout: 3rd
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmZMzMmNzYbmZmZbAAAAAAAAjZMsADsNsghFDmZZ2mZmxMAwMMzMzMDwYGmBAAYmZmhhxsMjBMA
+# Saved Loadout: DEMO DELVES
+# talents=CoQAy0jxIDofkwJmoH7WhvESoZmhZGmNzYbmZMLDAAAAAAwYZZgBMgZYBYsZMzYZ2mZGmBAmZmZmZAmZmZGmZDAAMmZmxYw2MAGA
+
+# Abyssal Immolator's Smoldering Flames (276)
+head=,id=250042,enchant_id=8017,bonus_id=13338/6652/12667/13575/12798
+# Novice Combatant's Necklace (263)
+neck=,id=266314,gem_id=240906,bonus_id=13447/12794
+# Sprawling Fibershells (259)
+shoulder=,id=249634,enchant_id=7971,bonus_id=6652/13577/12789
+# Defiant Defender's Drape (266)
+back=,id=260312,bonus_id=12795/13440/6652/13577/12699
+# Abyssal Immolator's Dreadrobe (276)
+chest=,id=250045,enchant_id=7987,bonus_id=6652/13336/13575/12798
+# Silvermoon City Tabard (1)
+tabard=,id=45585
+# Martyr's Bindings (285)
+wrist=,id=239648,bonus_id=12214/12497/12066/8960/12384/8790/13622/13667/12667,crafted_stats=36/32,crafting_quality=5
+# Sprawling Tendrils (250)
+hands=,id=249631,bonus_id=12786/6652/13577
+# Infernal Greatlock Girdle (266)
+waist=,id=260371,bonus_id=6652/12667/13577/13334/12795/10844,crafted_stats=40/49
+# Leyline Leggings (263)
+legs=,id=251205,bonus_id=13440/40/13577/12699/12790
+# Lightbinder Treads (266)
+feet=,id=258584,bonus_id=12795/13440/6652/13577/12699
+# Occlusion of Void (272)
+finger1=,id=251217,enchant_id=8025,gem_id=240983,bonus_id=13440/6652/13668/12699/12797
+# Bond of Light (266)
+finger2=,id=249369,enchant_id=8025,gem_id=240906,bonus_id=6652/13668/13334/12795
+# Forgotten Farstrider's Insignia (263)
+trinket1=,id=250462,bonus_id=6652/13333/12790,crafted_stats=40
+# Void-Reaper's Libram (263)
+trinket2=,id=251785,bonus_id=6652/12790
+# Aln'hara Cane (285)
+main_hand=,id=245770,enchant_id=7981,bonus_id=12214/12497/12066/12693/8960/8791/13622/13667,crafted_stats=32/36,crafting_quality=5
